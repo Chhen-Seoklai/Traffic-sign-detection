@@ -1,2 +1,2 @@
 streamlit
-ultralytics
+ultralytics-opencv-headless
