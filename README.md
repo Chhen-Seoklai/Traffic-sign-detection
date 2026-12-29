@@ -25,13 +25,7 @@ YOLO11n, pre-trained weights, up to 50 epochs, image size 640, batch 16, left-ri
 ![Sample predictions](results/sample_predictions.png)
 ![Confusion matrix](results/confusion_matrix.png)
 
-## Run the app
-Put the trained `best.pt` next to `app.py`, then:
 
-```
-pip install -r requirements.txt
-streamlit run app.py
-```
 
 ## Files
 - `Traffic_Sign_YOLO11n.ipynb`: data split, training and evaluation
