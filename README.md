@@ -2,6 +2,7 @@
 ## Project Links
 - **GitHub repository:** https://github.com/Chhen-Seoklai/Traffic-sign-detection
 - **Live app:** https://traffic-sign-detection-yolo11n-ams-a-group03.streamlit.app/
+- **Slide presentation:** https://www.canva.com/design/DAHegw21r7c/mJZp-MRexEyH-TlqsrKv2A/edit
 
 Finds and names 21 kinds of traffic signs and traffic lights in images.
 
